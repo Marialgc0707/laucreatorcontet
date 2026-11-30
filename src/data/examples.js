@@ -10,7 +10,7 @@
 // ============================================================
 export const NICHES = [
   { id: 'beauty', label: 'beauty & skincare', items: [
-    { title: 'Rutina de skincare', image: '', video: '' },
+    { title: 'Rutina de skincare', image: '/images/imagen4.jpg', video: '/videos/video4.mp4' },
     { title: 'Maquillaje paso a paso', image: '', video: '' },
     { title: 'Reseña de producto', image: '', video: '' },
     { title: 'Get ready with me', image: '', video: '' },
@@ -22,10 +22,10 @@ export const NICHES = [
     { title: 'Favoritos del mes', image: '', video: '' },
   ] },
   { id: 'mama', label: 'siendo mamá', items: [
-    { title: 'Un día de mamá', image: '', video: '' },
-    { title: 'Mis esenciales con bebé', image: '', video: '' },
-    { title: 'Rutina de la mañana', image: '', video: '' },
-    { title: 'Momentos en casa', image: '', video: '' },
+    { title: 'Outfits casual', image: '/images/imagen1.jpg', video: '/videos/video1.mp4' },
+    { title: 'Disfruto ser mamá', image: '/images/imagen2.jpg', video: '/videos/video2.mp4' },
+    { title: 'Un dia con nosotros', image: '/images/imagen5.jpg', video: '/videos/video5.mp4' },
+    { title: 'Momentos en casa', image: '/images/imagen3.jpg', video: '/videos/video3.mp4' },
   ] },
   { id: 'travel', label: 'travel', items: [
     { title: 'Escapada de fin de semana', image: '', video: '' },
