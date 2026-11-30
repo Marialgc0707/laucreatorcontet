@@ -4,6 +4,10 @@ import Photo from './Photo';
 import { StarField } from './Sticker';
 import { CATEGORIES, PROJECTS } from '../data/portfolioData';
 
+// Las rutas que empiezan con '/' llevan la base del sitio (en GitHub Pages: /laucreatorcontet/)
+const url = p => (p && p.startsWith('/') ? import.meta.env.BASE_URL + p.slice(1) : p);
+const isFile = v => /\.(mp4|webm)$/i.test(v || '');
+
 export default function Portfolio({ onHire }) {
   const [cat, setCat] = useState('Todos');
   const [idx, setIdx] = useState(null); // posición del proyecto abierto dentro de la lista filtrada
@@ -69,13 +73,26 @@ export default function Portfolio({ onHire }) {
       {/* Detalle del proyecto */}
       {sel && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-espresso/80 backdrop-blur-sm" onClick={() => setIdx(null)}>
-          <div role="dialog" aria-modal="true" aria-label={sel.title} onClick={e => e.stopPropagation()}
-            className="relative grid max-h-[90vh] w-full max-w-4xl overflow-auto rounded-3xl bg-butter text-espresso shadow-2xl md:grid-cols-[1fr_1.1fr]">
+          <div
+          className="relative grid max-h-[80vh] w-full max-w-3xl overflow-auto rounded-3xl md:grid-cols-2"
+          >
             <button onClick={() => setIdx(null)} aria-label="Cerrar" className="absolute z-10 p-2 transition rounded-full shadow-md right-3 top-3 bg-butter text-espresso hover:bg-white"><X size={20} /></button>
             {sel.video
-              ? <iframe src={sel.video} title={sel.title} className="aspect-[4/5] w-full md:aspect-auto md:min-h-[28rem]" allowFullScreen />
+              ? (isFile(sel.video)
+                  ? <video
+  src={url(sel.video)}
+  controls
+  autoPlay
+  playsInlineclassName="object-contain object-center w-full h-full bg-espresso"
+className="w-full h-full max-h-[80vh] object-contain bg-espresso"
+/>
+                  : <iframe
+                        src={sel.video}
+                        title={sel.title}
+                        className="object-contain object-center w-full h-full bg-espresso"
+                      />)
               : <Photo src={sel.image} alt={sel.title} label={sel.category} className={`aspect-[4/5] w-full md:aspect-auto md:min-h-[28rem] ${sel.tone}`} />}
-            <div className="flex flex-col p-7 md:p-9">
+            <div className="flex flex-col p-5 md:p-6">
               <div className="flex items-center justify-between text-sm">
                 <span className="px-3 py-1 font-semibold rounded-full bg-espresso text-butter">{sel.category}</span>
                 <span className="font-medium text-espresso-soft">{idx + 1} / {list.length}</span>

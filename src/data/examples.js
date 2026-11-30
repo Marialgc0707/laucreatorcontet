@@ -11,14 +11,14 @@
 export const NICHES = [
   { id: 'beauty', label: 'beauty & skincare', items: [
     { title: 'Rutina de skincare', image: '/images/imagen4.jpg', video: '/videos/video4.mp4' },
-    { title: 'Maquillaje paso a paso', image: '', video: '' },
-    { title: 'Reseña de producto', image: '', video: '' },
-    { title: 'Get ready with me', image: '', video: '' },
+    { title: 'Maquillaje paso a paso', image: '/images/imagen6.jpg', video: '/videos/video6.mp4' },
+    { title: 'Reseña de producto', image: '/images/imagen7.jpg', video: '/videos/video7.mp4' },
+    { title: 'Get ready with me', image: '/images/imagen10.jpg', video: '/videos/video10.mp4' },
   ] },
   { id: 'lifestyle', label: 'lifestyle', items: [
-    { title: 'Un día conmigo', image: '', video: '' },
-    { title: 'Café y rutina', image: '', video: '' },
-    { title: 'Outfit del día', image: '', video: '' },
+    { title: 'Una tarde de piscina', image: '/images/imagen11.jpg', video: '/videos/video11.mp4' },
+    { title: 'Café y rutina', image: '/images/imagen12.jpg', video: '/videos/video12.mp4' },
+    { title: 'Outfit del día', image: '/images/imagen9.jpg', video: '/videos/video9.mp4' },
     { title: 'Favoritos del mes', image: '', video: '' },
   ] },
   { id: 'mama', label: 'siendo mamá', items: [
@@ -28,9 +28,9 @@ export const NICHES = [
     { title: 'Momentos en casa', image: '/images/imagen3.jpg', video: '/videos/video3.mp4' },
   ] },
   { id: 'travel', label: 'travel', items: [
-    { title: 'Escapada de fin de semana', image: '', video: '' },
-    { title: 'Mi ruta favorita', image: '', video: '' },
-    { title: 'Qué empacar', image: '', video: '' },
-    { title: 'Rincones por descubrir', image: '', video: '' },
+    { title: 'Regalo de LOreal', image: '/images/imagen13.jpg', video: '/videos/video13.mp4' },
+    { title: 'Que nunca me falte CH', image: '/images/imagen14.jpg', video: '/videos/video14.mp4' },
+    { title: 'Mi rutina con APRILSKIN', image: '/images/imagen15.jpg', video: '/videos/video15.mp4' },
+    { title: 'Mis noches son con Medicure', image: '/images/imagen16.jpg', video: '/videos/video16.mp4' },
   ] },
 ];
